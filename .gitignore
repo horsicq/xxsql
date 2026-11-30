@@ -1,0 +1,7 @@
+/build*/
+/out/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/Private_docs/
